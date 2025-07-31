@@ -1,11 +1,30 @@
 
 
+// Assets Images
+import heroImage from '../Assets/dishPic.jpg';
+
 //Hero section
 export default function HeroSection() {
 
+const content = `
+Lorem ipsum dolor sit amet. In doloremque consequatur vel veniam illo qui quas 
+necessitatibus rem quia cupiditate eum sapiente rerum. Ad magnam dolorem et 
+facere galisum sed iure maxime At laboriosam nostrum quo iusto dolorum. Rem 
+quas saepe est harum`
+
     return(
-        <>
-        <h1>This is a Hero section</h1>
-        </>
+        <main className="hero">
+        {/* content */}
+        <div className="hero-content">
+            <div id='hero-text'>
+            <h1>Little Lemon Restaurant</h1>
+            <span>Located in New York, America</span>
+            </div>
+
+            <p>{content}</p>
+        </div>
+        {/* image */}
+        <img src={heroImage} alt="Hero image not found" />
+        </main>
     )
 }

@@ -1,11 +1,46 @@
 
 
+// Images Assets
+import dishOne from '../Assets/dish1(ostrich_egg).jpg';
+import dishTwo from '../Assets/dish2(meaty_meal).jpg';
+import dishThree from '../Assets/dish3(special healthy breakfast).jpg';
+
 //Dishes Table
 export default function PopularDishes() {
 
+const dishes = [
+    {
+        image: dishOne,
+        name: "Ostrich Egg",
+        ratings: "4.5"
+    },
+    {
+        image: dishTwo,
+        name: "Meaty Meal",
+        ratings: "4.2"
+    },
+    {
+        image: dishThree,
+        name: "Special Healthy Breakfast",
+        ratings: "4.8"
+    }
+]
+
     return(
-        <>
-        <h1>This is a Dishes section</h1>
-        </>
+        <article className="dishes">
+            <h2>Popular Dishes</h2>
+            {/* marble */}
+            <div className="marble">
+                {/* rendered list */}
+                {
+                    dishes.map((dish, index)=>(
+                        <div key={index}>
+                        <img src={dish.image} alt="ImageOne not found" />
+                        <p><b>{dish.name}</b><br />{dish.ratings} / 5</p>
+                        </div>
+                    ))
+                }
+            </div>
+        </article>
     )
 }

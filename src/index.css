@@ -1,13 +1,65 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* roots variables */
+:root {
+  --primaryOne: #495E57;
+  --primaryTwo: #F4CE14;
+  --secondaryOne: #333333;
+  --secondaryTwo: #FBDABB;
+  --secondaryThree: #EDEFEE;
+  --secondaryFour: #EE9972;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* button */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 7px;
+}
+
+/* headings */
+h2 {
+  color: var(--secondaryOne);
+  margin: 7px 15px;
+  font-size: 2rem;
+}
+
+/* footer */
+footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  place-items: center;
+  padding: 15px;
+  margin-top: 15px;
+ background-color: var(--secondaryFour); 
+}
+footer h3 {
+  color: var(--primaryOne);
+  font-size: 1.2rem;
+  margin: auto;
+}
+footer img{
+width: 150px;
+aspect-ratio: 1;
+border-radius: 50%;
+}
+footer .address, footer .social-links {
+  padding: 15px 7px;
+  list-style-type: none;
+}
+footer .social-links ul, footer .address p{
+  margin-top: 15px;
+  color: var(--secondaryThree);
+  list-style-type: none;
+  text-decoration: none;
+  letter-spacing: 1.5px;
 }

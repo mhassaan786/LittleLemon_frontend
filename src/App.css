@@ -1,3 +1,189 @@
-.App {
+
+
+/* header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin: 0px 15px;
+  padding: 7px 15px;  
+  background-color: var(--primaryTwo);
+}
+header img {
+  width: 75px;
+  aspect-ratio: 2/1;
+}
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+}
+header nav ul {
+  margin: auto;
+  list-style-type: none;
+}
+header nav ul li a {
+  text-decoration: none;
+  color: var(--primaryOne);
+}
+header nav ul li {
+  display: inline;
+  margin: 0px 15px;
+}
+header nav button {
+  color: var(--primaryTwo);
+  background-color: var(--primaryOne);
+  padding: 7px 15px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* hero section */
+.hero {
+  margin: 7px 15px;
+  padding: 7px 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: var(--primaryOne);
+}
+.hero-content {
+  margin: 15px 7px;
+  padding: 7px;
+  width: 75%;
+}
+#hero-text {
+  width: fit-content;
+  text-align: center; 
+  padding: 7px;
+}
+.hero h1 {  
+  color: var(--primaryTwo);
+  font-size: 2.7rem;
+  letter-spacing: 1.5px;
+}
+#hero-text span {
+  font-size: 16px;
+  color: var(--secondaryThree);
+}
+.hero p {
+  font-size: 24px;
+  color: var(--secondaryThree);
+  margin: 15px;
+  padding: 15px;
+  width: 75%;
+}
+.hero img {    
+  width: 20%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+/* highlights */
+.highlights {
+  margin: 15px 0px;
+  padding: 15px 7px;
+  background-color: var(--secondaryTwo);
+}
+.highlights .slider {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+  overflow-x: auto;
+  padding: 25px 50px;
+  scroll-behavior: smooth;  
+  scrollbar-width: none; /*for firefox*/
+  -ms-overflow-style: none; /*for IE and Edge*/
+}
+.slider::-webkit-scrollbar {
+  display: none; /*for chrome, safari and opera*/;
+}
+.highlights .slider .tiles {
+  background-color: var(--primaryTwo);
+  border-radius: 15px;
+  margin: 0px 15px;
+  flex-basis: 0;
+}
+.tiles img {
+  width: 250px;
+  aspect-ratio: 1.5/1;
+  border-radius: 15px;
+}
+.tiles h3, .tiles p {
+  padding: 7px 15px;
+  color: var(--secondaryOne);
+}
+.tiles h3 {
   text-align: center;
 }
+
+/* popular dishes */
+.dishes {
+  margin: 15px 0px;
+  padding: 15px 7px;
+  background-color: var(--secondaryThree);
+}
+.marble {
+  max-width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 7px 15px;
+}
+.marble div:hover {
+  transform: scale(1.02);
+  box-shadow: 5px 10px 7px var(--secondaryOne);
+  transition: all 0.3s ease-in-out;
+}
+.marble div {  
+  background-color: var(--secondaryOne);
+  border-radius: 15px;
+}
+.marble div img {
+  width: 250px;
+  aspect-ratio: 1.5/1;
+  border-radius: 15px;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 70%);
+}
+.marble div p {
+  margin-bottom: 7px;
+  padding: 7px;
+  color: var(--secondaryThree);
+  line-height: 25px;
+}
+
+/* about */
+.about {
+  margin: 15px;
+  padding: 25px;
+  background-color: var(--secondaryOne);
+}
+.about h2 {
+  color: var(--secondaryThree)
+}
+.about p {
+  color: var(--secondaryThree);
+  margin: 15px;
+  padding: 7px 15px;
+}
+.about .dishesSuper {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 7px 15px;
+  padding: 15px;
+}
+.dishesSuper img {
+  width: 80px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+/* reponsiveness */
