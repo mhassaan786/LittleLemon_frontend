@@ -40,10 +40,10 @@ footer {
   place-items: center;
   padding: 15px;
   margin-top: 15px;
- background-color: var(--secondaryFour); 
+  background-color: var(--secondaryOne);
 }
 footer h3 {
-  color: var(--primaryOne);
+  color: var(--primaryTwo);
   font-size: 1.2rem;
   margin: auto;
 }

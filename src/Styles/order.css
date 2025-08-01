@@ -1,0 +1,93 @@
+
+
+.order-online {
+    padding: 15px 0px;
+}
+.order-online h1 {
+    text-align: left;
+    font-size: 1.5rem;
+    color: var(--secondaryOne);
+    margin: 7px 15px;
+}
+.order-online > .imageContain {
+    width: 100%;
+    text-align: center;
+}
+.order-online img {
+    width: 200px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    margin: 15px auto;
+}
+.contentWel >  p {
+    margin: 25px 7px;
+    color: var(--secondaryOne);
+    text-align: center;
+}
+.sliderOrder {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    overflow-x: auto;
+    padding: 15px 7px;
+    background-color: var(--primaryTwo);
+    align-items: center;
+    justify-content: space-between;
+}
+.sliderOrder > .tilesOrder {
+    background-color: var(--secondaryTwo);
+    width: 250px;
+    flex-shrink: 0;
+    border-radius: 25px;
+}
+.tilesOrder:hover {
+    transform: scale(1.03);
+    box-shadow: 2px 5px 3px var(--secondaryOne);
+} 
+.tilesOrder img {
+    margin: 0;
+    width: 100%;
+    aspect-ratio: 1.5/1;
+    border-radius: 25px;
+}
+.tilesOrder h3 {
+    text-align: center;
+    color: var(--secondaryOne);
+    font-size: 1.2rem;
+    margin: 7px 0;
+}
+.tilesOrder p {
+    padding: 7px 15px;
+}
+.addToCart {
+    text-align: center;
+    cursor: pointer;
+    padding: 7px 0px;
+    border-radius: 0px 0px 25px 25px;
+    transition: all 0.5s ease-in-out;
+    background-color: var(--secondaryFour);
+}
+.addToCart:hover {
+    font-weight: bold;
+    background-color: var(--secondaryOne);
+    color: var(--secondaryThree);
+}
+.menus .order-btn {
+    width: 100%;
+    text-align: center;
+    margin: 25px 0px 15px;
+}
+.order-btn button {
+    background-color: var(--secondaryOne);
+    color: var(--secondaryThree);
+    font-weight: bolder;
+    font-size: 16px;
+    padding: 15px;
+    border-radius: 25px;
+    transition: 0.3s all ease-in-out;
+}
+.order-btn button:hover {
+    background-color: var(--secondaryThree);
+    color: var(--secondaryOne);
+    box-shadow: 2px 5px 3px var(--secondaryOne);
+}

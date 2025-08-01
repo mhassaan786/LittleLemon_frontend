@@ -1,0 +1,61 @@
+
+.reserve-table {
+    margin: 15px 0px;
+    padding: 15px 25px;
+    background-color: var(--primaryOne);
+}
+.reserve-table h1 {
+    color: var(--primaryTwo);
+    font-size: 2rem;
+    text-align: center;
+    margin: 15px 7px 25px;
+}
+.reserve-table form {
+    display: grid;
+    grid-template-rows: auto;
+    gap: 15px;
+    place-items: center;
+    margin: 7px;
+    font-family: poppins, sans-serif;
+    padding: 7px;
+}
+.reserve-table form div:not(.dropdowns) {
+    display: grid;
+    place-items: center;
+    grid-template-columns: 1fr 2fr;
+    width: 100%;
+    padding: 7px;
+}
+.reserve-table form div label {
+    color: var(--primaryTwo);
+    margin-bottom: 7px;
+}
+.reserve-table form div input,
+.reserve-table form div select{
+    padding: 7px 15px;
+    width: 100%;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 15px;
+}
+.reserve-table form button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: var(--primaryTwo);
+    color: var(--primaryOne);
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 15px;
+}
+.reserve-table .dropdowns {
+    margin: 15px 0px;
+    text-align: center;
+}
+.reserve-table .dropdowns select {
+    padding: 7px 15px;
+    margin-top: 15px;
+}
+.reserve-table .dropdowns label {
+    margin: 7px 0px;
+}

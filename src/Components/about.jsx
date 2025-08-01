@@ -15,7 +15,7 @@ const AboutContent = "Lorem ipsum dolor sit amet. Ea eligendi libero et quod con
 const Images = [item1, item4, item5, dishPic, item9]
 
     return(
-        <div className="about">
+        <div className="about" id='about'>
             <h2>About Us</h2>
             <p>{AboutContent}</p>
             {/* images */}

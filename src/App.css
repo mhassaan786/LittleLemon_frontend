@@ -1,5 +1,4 @@
 
-
 /* header */
 header {
   display: flex;
@@ -7,7 +6,7 @@ header {
   align-items: center;
   gap: 15px;
   margin: 0px 15px;
-  padding: 7px 15px;  
+  padding: 7px 15px;
   background-color: var(--primaryTwo);
 }
 header img {
@@ -40,6 +39,22 @@ header nav button {
   font-weight: bold;
   font-size: 1rem;
 }
+
+/* another icons come */
+.humberger {
+  position: relative;
+  display: none;
+  font-size: 1.2rem;
+  color: var(--primaryTwo);
+  padding: 5px 15px;
+  background-color: var(--primaryOne);
+  cursor: pointer;
+  border-radius: 7px;
+}
+.humberger:hover {
+  transition: 0.5s all ease-in;
+  opacity: 0.5;
+} 
 
 /* hero section */
 .hero {
@@ -156,12 +171,11 @@ header nav button {
   color: var(--secondaryThree);
   line-height: 25px;
 }
-
 /* about */
 .about {
   margin: 15px;
   padding: 25px;
-  background-color: var(--secondaryOne);
+ background-color: var(--secondaryFour);
 }
 .about h2 {
   color: var(--secondaryThree)
@@ -187,3 +201,67 @@ header nav button {
 }
 
 /* reponsiveness */
+
+/* other devices laptop, tablet */
+@media screen and (max-width: 768px) {
+  header {
+    padding: 15px 7px;
+    margin: 7px 0px;
+  }
+  header nav {
+    display: none;
+  }
+  .humberger {
+    display: block;
+  }  
+  nav.active {
+    position: absolute;
+    top: 50px;
+    right: 25px;
+    display: block;
+    flex-direction: column;
+    width: auto;
+    gap: 7px;
+    padding: 7px 15px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    background-color: var(--primaryTwo);
+    transition: 0.75s all ease-in-out;
+  }
+  nav ul {    
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 15px;
+  }
+  .hero img {
+    width: 35%;
+    margin-bottom: 15px;
+  }
+  .hero {
+    flex-direction: column;
+    justify-content: center;
+    padding: 7px;
+  }
+  .hero-content {
+    width: 100%;
+  }
+  .highlights .slider {
+    padding: 7px;
+  }
+  .about {
+    margin: 15px 0px; 
+  }
+}
+
+/* mobile devices */
+@media screen and (max-width: 480px) {
+  header {margin: 0;}
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+  .hero p {
+    padding: 7px;
+    font-size: 16px;
+  }
+}
