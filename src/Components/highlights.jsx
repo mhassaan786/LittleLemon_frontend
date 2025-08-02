@@ -107,7 +107,7 @@ slider.scrollTo({
             {
                 listedItems.map((item, index)=>(
                     <div className='tiles' key={index}>
-                        <img src={item.image} alt={`item-${index}`} />
+                        <img loading="lazy" src={item.image} alt={`item-${index}`} />
                         <h3>{item.title}</h3>
                         <p>Price: {item.price}</p>
                         <p>{item.description}</p>

@@ -22,7 +22,7 @@ const Images = [item1, item4, item5, dishPic, item9]
             <div className="dishesSuper">
                 {
                     Images.map((image, index)=>(
-                        <img key={index} src={image} alt={ `${image} not found`}/>
+                        <img loading="lazy" key={index} src={image} alt={ `${image} not found`}/>
                     ))
                 }
             </div>

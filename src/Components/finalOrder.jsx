@@ -1,5 +1,5 @@
-import { useState } from "react"
 
+import { useNavigate } from "react-router-dom"
 
 export default function FinalizeOrder() {
 
@@ -30,12 +30,15 @@ const itemsListed = [
     },
 ]
 
+const nav = useNavigate();
+
 // calculation amount
 const totalAmount = itemsListed.reduce((acc, item)=>{
     return acc + item.cost * item.quantity
 }, 0).toFixed(2);
 
     return (
+<>
         <main className="final-order">
         <h2>Order Now!</h2>
         <section className="main-order">
@@ -54,7 +57,7 @@ const totalAmount = itemsListed.reduce((acc, item)=>{
                         itemsListed.map((items, index)=> (
                             <li key={index}>
                                 <p>{index + 1}</p>
-                                <p>{items.item} '{items.quantity}'</p>
+                                <p><b>{items.quantity}</b> - {items.item}</p>
                                 <p>{items.cost.toFixed(2)}</p>
                             </li>
                         ))
@@ -67,11 +70,13 @@ const totalAmount = itemsListed.reduce((acc, item)=>{
                 </div>
             </div>
         </section>
-        {/* map */}
-        <section onClick={()=> alert("This feature is preimuim!")} className="map">
-            <p>Choose Location</p>
-            <p>&#128506;</p>
-        </section>
         </main>
+        {/* map */}
+        <article onClick={()=> alert("This feature is preimium!")} className="map">
+            <p>Choose Location</p>
+            <p style={{fontSize: "30px"}}>&#128506;</p>
+        </article>
+        <button className="backToCart" onClick={() => nav(-1)}>Back</button>
+</>
     )
 }

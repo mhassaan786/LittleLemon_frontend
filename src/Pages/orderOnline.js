@@ -16,7 +16,7 @@ const username = "Username"
         <main className="order-online">
             {/* image Logo */}
             <div className="imageContain">
-            <img src={LogoImage} alt="Logo not found" />
+            <img loading="lazy" src={LogoImage} alt="Logo not found" />
             </div>
             {/* content */}
             <div className="contentWel">

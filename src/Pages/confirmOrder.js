@@ -15,7 +15,7 @@ export default function ConfirmOrder(){
         <div className="confirm-order">
         <Header />
         <div className="imageContain">
-        <img src={LogoImage} alt="Logo not found" />
+        <img loading="lazy" src={LogoImage} alt="Logo not found" />
         </div>
         <FinalizeOrder />
         <Footer />

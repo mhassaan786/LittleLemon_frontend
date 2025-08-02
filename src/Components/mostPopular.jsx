@@ -35,7 +35,7 @@ const dishes = [
                 {
                     dishes.map((dish, index)=>(
                         <div key={index}>
-                        <img src={dish.image} alt="ImageOne not found" />
+                        <img loading="lazy" src={dish.image} alt="ImageOne not found" />
                         <p><b>{dish.name}</b><br />{dish.ratings} / 5</p>
                         </div>
                     ))

@@ -85,7 +85,7 @@ const listedItems = [
                 {
                     listedItems.map((items, index)=>(
                         <div key={index} className='tilesOrder'>
-                            <img src={items.image} alt={ `${items.title} not found`} />
+                            <img loading="lazy" src={items.image} alt={ `${items.title} not found`} />
                             <h3>{items.title}</h3>
                             <p>Cost: {items.price}</p>
                             <p className="addToCart">Add to cart</p>

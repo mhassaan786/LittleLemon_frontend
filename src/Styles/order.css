@@ -156,10 +156,21 @@
 .map {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     width: 100%;
     background-color: var(--secondaryOne);
     padding: 15px 7px;
     margin: 15px 0px;
     font-size: 18px;
     color: var(--secondaryTwo);
+}
+.map:hover {
+    cursor: pointer;
+}
+.backToCart {
+    padding: 7px 15px;
+    margin: 25px 15px;
+    font-size: large;
+    color: var(--secondaryThree);
+    background-color: var(--secondaryFour);
 }

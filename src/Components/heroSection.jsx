@@ -24,7 +24,7 @@ quas saepe est harum`
             <p>{content}</p>
         </div>
         {/* image */}
-        <img src={heroImage} alt="Hero image not found" />
+        <img loading="lazy" src={heroImage} alt="Hero image not found" />
         </main>
     )
 }

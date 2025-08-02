@@ -12,7 +12,7 @@ const Address = "Lorem ipsum dolor sit amet. Ea eligendi libero et quod consequa
     return(
         <footer>
         {/* images */}
-        <img src={dishOwner} alt="Dishowner Not Found" />
+        <img loading="lazy" src={dishOwner} alt="Dishowner Not Found" />
         {/* social links */}
         <div className='social-links'>
             <h3>Social Links</h3>
