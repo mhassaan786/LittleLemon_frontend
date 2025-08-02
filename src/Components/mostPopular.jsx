@@ -1,9 +1,9 @@
 
 
 // Images Assets
-import dishOne from '../Assets/dish1(ostrich_egg).jpg';
-import dishTwo from '../Assets/dish2(meaty_meal).jpg';
-import dishThree from '../Assets/dish3(special healthy breakfast).jpg';
+import dishOne from '../Assets/dish1(ostrich_egg).webp';
+import dishTwo from '../Assets/dish2(meaty_meal).webp';
+import dishThree from '../Assets/dish3(special healthy breakfast).webp';
 
 //Dishes Table
 export default function PopularDishes() {

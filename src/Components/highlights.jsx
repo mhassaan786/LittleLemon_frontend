@@ -2,13 +2,13 @@
 
 // Assets / Images
 import { useEffect, useRef } from 'react';
-import item1 from '../Assets/item1(cheesy burger).jpg';
-import item2 from '../Assets/item2(healthy pasta).jpg';
-import item3 from '../Assets/item3(fruity pizza).jpg';
-import item4 from '../Assets/item4(chicken zingerBurger).jpg';
-import item5 from '../Assets/item5(tasty salan).jpg';
-import item6 from '../Assets/item6(orange juice).jpg';
-import item7 from '../Assets/item7(soft drinks).jpg';
+import item1 from '../Assets/item1(cheesy burger).webp';
+import item2 from '../Assets/item2(healthy pasta).webp';
+import item3 from '../Assets/item3(fruity pizza).webp';
+import item4 from '../Assets/item4(chicken zingerBurger).webp';
+import item5 from '../Assets/item5(tasty salan).webp';
+import item6 from '../Assets/item6(orange juice).webp';
+import item7 from '../Assets/item7(soft drinks).webp';
 import item8 from '../Assets/item8(refeshments drinks).jpg';
 import item9 from '../Assets/item9(Almond Chocalate dessert).jpg';
 

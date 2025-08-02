@@ -1,7 +1,7 @@
 
 
 // Assets Images
-import heroImage from '../Assets/dishPic.jpg';
+import heroImage from '../Assets/dishPic.webp';
 
 //Hero section
 export default function HeroSection() {

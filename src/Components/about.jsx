@@ -1,10 +1,10 @@
 
 
 // dishes
-import item1 from '../Assets/item1(cheesy burger).jpg';
-import item4 from '../Assets/item4(chicken zingerBurger).jpg';
-import item5 from '../Assets/item5(tasty salan).jpg';
-import dishPic from '../Assets/dishPic.jpg';
+import item1 from '../Assets/item1(cheesy burger).webp';
+import item4 from '../Assets/item4(chicken zingerBurger).webp';
+import item5 from '../Assets/item5(tasty salan).webp';
+import dishPic from '../Assets/dishPic.webp';
 import item9 from '../Assets/item9(Almond Chocalate dessert).jpg';
 
 //About section

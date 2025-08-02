@@ -1,7 +1,7 @@
 
 
 // dishOwner
-import dishOwner from '../Assets/dishOwner.jpg';
+import dishOwner from '../Assets/dishOwner.webp';
 
 //Footer
 export default function Footer() {

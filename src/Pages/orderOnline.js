@@ -2,7 +2,7 @@
 
 // importing components / styles
 import LogoImage from '../Assets/logoImage.jpg'
-import PicOwner from "../Assets/dishOwner.jpg"
+import PicOwner from "../Assets/dishOwner.webp"
 import OrderNow from '../Components/orderForm';
 import Header from '../Components/header';
 import Footer from '../Components/footer';

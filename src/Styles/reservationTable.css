@@ -30,6 +30,23 @@
     color: var(--primaryTwo);
     margin-bottom: 7px;
 }
+.reserve-table form div .dateShift {
+    position: relative;
+    padding: 7px 15px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 15px;    
+}
+.dateShift input {    
+    position: absolute;
+    background-color: aliceblue;
+    visibility: hidden;
+}
+.dateShift span {
+    color: var(--secondaryThree);
+    width: max-content;
+}
+
 .reserve-table form div input,
 .reserve-table form div select{
     padding: 7px 15px;
