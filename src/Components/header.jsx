@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 
 // Image Assets
-import Logo from '../Assets/logoImage.jpg'
+import Logo from '../Assets/logoImage.webp'
 
 //Header Section
 export default function Header() {

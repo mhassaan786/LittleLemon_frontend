@@ -8,8 +8,8 @@ import item4 from '../Assets/item4(chicken zingerBurger).webp';
 import item5 from '../Assets/item5(tasty salan).webp';
 import item6 from '../Assets/item6(orange juice).webp';
 import item7 from '../Assets/item7(soft drinks).webp';
-import item8 from '../Assets/item8(refeshments drinks).jpg';
-import item9 from '../Assets/item9(Almond Chocalate dessert).jpg';
+import item8 from '../Assets/item8(refeshments drinks).webp';
+import item9 from '../Assets/item9(Almond Chocalate dessert).webp';
 
 import {useNavigate} from "react-router-dom"
 

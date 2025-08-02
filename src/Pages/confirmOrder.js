@@ -1,7 +1,7 @@
 
 
 // importing assets
-import LogoImage from "../Assets/dishOwner.webp";
+import LogoImage from "../Assets/logoImage.webp";
 
 // importing components
 import Header from "../Components/header"

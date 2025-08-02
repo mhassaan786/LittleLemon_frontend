@@ -1,8 +1,7 @@
 
 
 // importing components / styles
-import LogoImage from '../Assets/logoImage.jpg'
-import PicOwner from "../Assets/dishOwner.webp"
+import LogoImage from '../Assets/logoImage.webp'
 import OrderNow from '../Components/orderForm';
 import Header from '../Components/header';
 import Footer from '../Components/footer';
@@ -17,7 +16,7 @@ const username = "Username"
         <main className="order-online">
             {/* image Logo */}
             <div className="imageContain">
-            <img src={PicOwner} alt="Logo not found" />
+            <img src={LogoImage} alt="Logo not found" />
             </div>
             {/* content */}
             <div className="contentWel">
