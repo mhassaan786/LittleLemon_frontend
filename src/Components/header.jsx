@@ -48,7 +48,7 @@ window.addEventListener('scroll', handleScroll)
             <button onClick={()=> {nav("/login")}}>Login</button>
         </nav>
         {/* humberger icon */}
-        <div className='humberger' onClick={handleClick}>
+        <div className='humberger' onClick={handleClick} aria-hidden="true">
            <span dangerouslySetInnerHTML={{__html: dia}}></span> 
         </div>
         </header>

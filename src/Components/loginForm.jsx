@@ -41,7 +41,7 @@ nav("/")
                 <input required type="password" value={formInfo.password} onChange={handleChange} name="password" id="password" placeholder="type your password" />
             </div>
             {/* join */}            
-            <Link className="link" to="/register">Don't have an account?</Link>
+            <Link aria-label="join" className="link" to="/register">Don't have an account?</Link>
             {/* submit password */}
             <button>Login</button>
         </form>

@@ -19,7 +19,7 @@ const Images = [item1, item4, item5, dishPic, item9]
             <h2>About Us</h2>
             <p>{AboutContent}</p>
             {/* images */}
-            <div className="dishesSuper">
+            <div tabIndex="0" className="dishesSuper">
                 {
                     Images.map((image, index)=>(
                         <img loading="lazy" key={index} src={image} alt={ `${image} not found`}/>

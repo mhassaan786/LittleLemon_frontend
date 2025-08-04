@@ -57,7 +57,7 @@ const handleSubmit = (e) => {
 return(
         <main className="reserve-table">
         <h1>RESERVE YOUR DESIRED TABLE NOW!</h1>
-        <form onSubmit={handleSubmit}>
+        <form tabIndex="0" aria-label='reserve table' onSubmit={handleSubmit}>
             <div>
                 <label htmlFor="name">Name: </label>
                 <input onChange={handleChange} value={formInfo.tableHolder} type="text" name="tableHolder" id="name" placeholder="who is the table holder?"/>

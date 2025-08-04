@@ -14,7 +14,7 @@ const Address = "Lorem ipsum dolor sit amet. Ea eligendi libero et quod consequa
         {/* images */}
         <img loading="lazy" src={dishOwner} alt="Dishowner Not Found" />
         {/* social links */}
-        <div className='social-links'>
+        <div aria-hidden="true" className='social-links'>
             <h3>Social Links</h3>
             <ul>
                 <li>facebook_link</li>

@@ -15,7 +15,7 @@ quas saepe est harum`
     return(
         <main className="hero">
         {/* content */}
-        <div className="hero-content">
+        <div aria-label='herosection' className="hero-content">
             <div id='hero-text'>
             <h1>Little Lemon Restaurant</h1>
             <span>Located in New York, America</span>

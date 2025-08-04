@@ -103,7 +103,7 @@ slider.scrollTo({
     return(
         <section className="highlights" id='menu'>
         <h2>What's Special inside?</h2>
-        <div className="slider" ref={scrollRef}>
+        <div className="slider" ref={scrollRef} aria-label='items'>
             {
                 listedItems.map((item, index)=>(
                     <div className='tiles' key={index}>

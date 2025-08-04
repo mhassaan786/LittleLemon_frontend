@@ -32,7 +32,7 @@ nav("/login")
 }
 
     return (
-        <form onSubmit={handleSubmit} className="form-data">
+        <form tabIndex="0" onSubmit={handleSubmit} className="form-data">
             <div>
                 <label htmlFor="name">Name: </label>
                 <input required type="text" onChange={handleChange} value={formInfo.name} name="name" id="name" placeholder="type your name"/>
@@ -46,7 +46,7 @@ nav("/login")
                 <input required type="password" onChange={handleChange} value={formInfo.password} name="password" id="password" placeholder="type your password" />
             </div>
             {/* join */}            
-            <Link className="link" to="/login"> Already have an account?</Link>
+            <Link aria-label="login" className="link" to="/login"> Already have an account?</Link>
             {/* submit password */}
             <button type="submit">Register</button>
         </form>

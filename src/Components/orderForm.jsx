@@ -133,7 +133,7 @@ let listedItems = [
     return (
     <div className="menus">
         <h2>Our Menus</h2>
-            <div className="sliderOrder">
+            <div className="sliderOrder" aria-label='menu'>
 
                 {/* content to be rendered */}
                 {
@@ -154,9 +154,9 @@ let listedItems = [
                                     <p style={{width:"100%"}} onClick={() => handleAddCart(items)}>Add to cart</p>
                                     :
                                     <div className='cart'>
-                                    <button onClick={() => handleAddCart(items)}>+</button>
+                                    <button aria-label='add to cart' onClick={() => handleAddCart(items)}>+</button>
                                     <p>{quantity}</p>
-                                    <button onClick={() => handleRemoveCart(items.id)}>-</button>
+                                    <button aria-label='remove from cart ' onClick={() => handleRemoveCart(items.id)}>-</button>
                                     </div>
                                 }                               
                             </div>

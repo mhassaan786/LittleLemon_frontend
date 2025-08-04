@@ -1,5 +1,4 @@
 
-
 // Images Assets
 import dishOne from '../Assets/dish1(ostrich_egg).webp';
 import dishTwo from '../Assets/dish2(meaty_meal).webp';
@@ -30,7 +29,7 @@ const dishes = [
         <article className="dishes">
             <h2>Popular Dishes</h2>
             {/* marble */}
-            <div className="marble">
+            <div className="marble" aria-hidden="true">
                 {/* rendered list */}
                 {
                     dishes.map((dish, index)=>(

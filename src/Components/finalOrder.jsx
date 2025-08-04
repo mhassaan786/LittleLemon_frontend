@@ -55,9 +55,9 @@ const handleOrder = () => {
         <h2>Order Now!</h2>
         <section className="main-order">
             <h3>Your Items:- </h3>
-            <div className="table">
+            <div aria-hidden="true" className="table">
                 {/* headers */}
-                <div className="order-header">
+                <div aria-hidden="true" className="order-header">
                     <p>S.no</p>
                     <p>Items</p>
                     <p>Price ($)</p>
@@ -76,7 +76,7 @@ const handleOrder = () => {
                     }
                 </ul>
                 {/* total cost */}
-                <div className="order-cost">
+                <div aria-hidden="true" className="order-cost">
                     <strong>Total Cost:</strong>
                     <strong>${totalAmount}/-</strong>
                 </div>
