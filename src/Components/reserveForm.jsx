@@ -3,18 +3,21 @@
 import '../Styles/reservationTable.css'
 
 // other react
-import { useRef, useState } from 'react'
+import { useRef, useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom';
 
 //Reserve Table
 export default function ReserveForm() {
 
 const dateMark = useRef(null);
+const [catchDate, setDate] = useState("Choose Date...");
+const [showDate, setshownDate] = useState(false);
+// const [selDate, setSelDate] = useState('');
 const nav = useNavigate();
 
 const [formInfo, setInfo] = useState({
     tableHolder : "",
-    dateGet : "Choose Date...",
+    dateGet : "",
     strength : "",
     events : "",
     slots : "",
@@ -22,9 +25,11 @@ const [formInfo, setInfo] = useState({
 
 // date handler
 const handleDate = () => {
+    setshownDate(true)
 dateMark.current.click();
 }
 
+// handle change
 const handleChange = (e) => {
     const {name, value} = e.target;
     setInfo((...prev)=>({
@@ -33,6 +38,15 @@ const handleChange = (e) => {
     }))
 }
 
+
+// catching date
+useEffect(()=>{
+        if( !(formInfo.dateGet === "" || formInfo.dateGet === null || formInfo.dateGet === undefined) ) {
+        setDate(formInfo.dateGet)
+    }
+
+}, [formInfo.dateGet])
+
 // handlesubmit 
 const handleSubmit = (e) => {
     e.preventDefault();
@@ -40,7 +54,7 @@ const handleSubmit = (e) => {
     nav("/")
 }
 
-    return(
+return(
         <main className="reserve-table">
         <h1>RESERVE YOUR DESIRED TABLE NOW!</h1>
         <form onSubmit={handleSubmit}>
@@ -51,8 +65,8 @@ const handleSubmit = (e) => {
             <div>
                 <label htmlFor="date">Date: </label>
                 <div className='dateShift'>
-                <span onClick={handleDate}> {formInfo.dateGet} </span>
-                <input ref={dateMark} onChange={handleChange} value={formInfo.dateGet} type="date" name="dateGet" id="date" placeholder="Choose the date..." />
+                <span onClick={handleDate}> {showDate ? "" : "Choose Date"} </span>
+                <input ref={dateMark} className={showDate?'visible':''} onChange={handleChange} value={formInfo.dateGet} type="date" name="dateGet" id="date" placeholder="Choose the date..." />
                 </div>
             </div>
             <div>

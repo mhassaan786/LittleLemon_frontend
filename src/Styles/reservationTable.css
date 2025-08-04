@@ -32,6 +32,7 @@
 }
 .reserve-table form div .dateShift {
     position: relative;
+    display: flex;
     padding: 7px 15px;
     width: 100%;
     cursor: pointer;
@@ -41,6 +42,11 @@
     position: absolute;
     background-color: aliceblue;
     visibility: hidden;
+}
+.dateShift input.visible {    
+    position: static;
+    background-color: aliceblue;
+    visibility: visible;
 }
 .dateShift span {
     color: var(--secondaryThree);

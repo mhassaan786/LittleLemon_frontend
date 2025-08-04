@@ -1,41 +1,53 @@
 
-import { useNavigate } from "react-router-dom"
+import { useNavigate, useLocation } from "react-router-dom"
 
 export default function FinalizeOrder() {
 
-const itemsListed = [
-    {
-        id: 1,
-        item: "Special Chicken Pasta",
-        quantity: 1, 
-        cost: 500.0
-    },
-    {
-        id: 2,
-        item: "Chicken Roll",
-        quantity: 2, 
-        cost: 60.0
-    },
-    {
-        id: 3,
-        item: "Chocolate Dessert",
-        quantity: 1, 
-        cost: 300.0
-    },
-    {
-        id: 4,
-        item: "Mega Chicken Pizza",
-        quantity: 1, 
-        cost: 730.0
-    },
-]
+// const itemsListed = [
+//     {
+//         id: 1,
+//         item: "Special Chicken Pasta",
+//         quantity: 1, 
+//         cost: 500.0
+//     },
+//     {
+//         id: 2,
+//         item: "Chicken Roll",
+//         quantity: 2, 
+//         cost: 60.0
+//     },
+//     {
+//         id: 3,
+//         item: "Chocolate Dessert",
+//         quantity: 1, 
+//         cost: 300.0
+//     },
+//     {
+//         id: 4,
+//         item: "Mega Chicken Pizza",
+//         quantity: 1, 
+//         cost: 730.0
+//     },
+// ]
+
+// finding items from cart
+const Location = useLocation();
+const itemsListed = Location.state?.itemsCart || []
 
 const nav = useNavigate();
 
 // calculation amount
 const totalAmount = itemsListed.reduce((acc, item)=>{
-    return acc + item.cost * item.quantity
+    return acc + item.price * item.quantity
 }, 0).toFixed(2);
+
+// handleOrder
+const handleOrder = () => {
+    alert("your order is on the way Rs 250 is added as delivery charges!")
+    setTimeout(()=>{
+        nav("/")
+    }, 1000)
+}
 
     return (
 <>
@@ -57,8 +69,8 @@ const totalAmount = itemsListed.reduce((acc, item)=>{
                         itemsListed.map((items, index)=> (
                             <li key={index}>
                                 <p>{index + 1}</p>
-                                <p><b>{items.quantity}</b> - {items.item}</p>
-                                <p>{items.cost.toFixed(2)}</p>
+                                <p><b>{items.quantity}</b> - {items.title}</p>
+                                <p>{items.price.toFixed(2)}</p>
                             </li>
                         ))
                     }
@@ -76,7 +88,8 @@ const totalAmount = itemsListed.reduce((acc, item)=>{
             <p>Choose Location</p>
             <p style={{fontSize: "30px"}}>&#128506;</p>
         </article>
-        <button className="backToCart" onClick={() => nav(-1)}>Back</button>
+        <button className="ordernow" onClick={handleOrder}>Order Now!</button>
+        <button className="backToCart" onClick={() => nav("/order", {state: {itemsListed} })}>Back</button>
 </>
     )
 }

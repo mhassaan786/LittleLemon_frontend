@@ -35,7 +35,7 @@
     gap: 15px;
     width: 100%;
     overflow-x: auto;
-    padding: 15px 7px;
+    padding: 25px 7px;
     background-color: var(--primaryTwo);
     align-items: center;
     justify-content: space-between;
@@ -68,15 +68,46 @@
 .addToCart {
     text-align: center;
     cursor: pointer;
+    width: 100%;
     padding: 7px 0px;
+    font-size: large;
     border-radius: 0px 0px 25px 25px;
     transition: all 0.5s ease-in-out;
+    color: var(--secondaryOne);
     background-color: var(--secondaryFour);
 }
 .addToCart:hover {
     font-weight: bold;
     background-color: var(--secondaryOne);
     color: var(--secondaryThree);
+}
+.cart {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    font-size: large;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 15px;
+}
+.cart p {
+    background-color: #fff;
+    width: 75%;
+    border-radius: 15px;
+}
+.cart:hover p {
+    color: var(--secondaryOne);
+}
+.cart button {
+    padding: 7px 10px;
+    background-color: transparent;
+    color: var(--secondaryThree);
+    font-size: larger;
+    font-weight: bold;
+}
+.cart:hover button {
+    color: var(--secondaryOne);
+    background-color: var(--secondaryThree);
 }
 .menus .order-btn {
     width: 100%;
@@ -166,6 +197,15 @@
 }
 .map:hover {
     cursor: pointer;
+}
+.ordernow {
+    display: block;
+    font-size: large;
+    font-weight: bold;
+    margin: 7px auto;
+    padding: 7px 15px;
+    color: var(--primaryOne);
+    background-color: var(--primaryTwo);
 }
 .backToCart {
     padding: 7px 15px;
